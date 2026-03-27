@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – ScrapeFox</title>
+  <meta name="description" content="Contact the ScrapeFox team. Get help with the extension, report bugs, or ask questions."/>
+  <link rel="canonical" href="https://scrapefox.com/contact.html"/>
+  <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; max-width:900px; margin:0 auto; }
+    .contact-form { display:flex; flex-direction:column; gap:16px; }
+    .form-group { display:flex; flex-direction:column; gap:6px; }
+    .form-group label { font-size:.9rem; font-weight:600; color:var(--text); }
+    .form-group input, .form-group textarea, .form-group select {
+      background:var(--surf); border:1px solid var(--border); border-radius:9px;
+      padding:12px 16px; color:var(--text); font-family:'DM Sans',sans-serif; font-size:.95rem;
+      transition:border-color .2s; outline:none;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color:var(--orange); }
+    .form-group textarea { min-height:140px; resize:vertical; }
+    .contact-info { display:flex; flex-direction:column; gap:24px; padding-top:8px; }
+    .info-item { display:flex; align-items:flex-start; gap:16px; }
+    .info-icon { width:44px; height:44px; background:rgba(245,130,10,.1); border:1px solid rgba(245,130,10,.2); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:1.2rem; flex-shrink:0; }
+    .info-item h4 { margin-bottom:4px; font-size:.95rem; }
+    .info-item p { font-size:.88rem; }
+    @media(max-width:640px){ .contact-grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<nav class="navbar"><div class="nav-inner">
+  <a href="index.html" class="nav-logo"><img src="images/favicon-48.png" alt="ScrapeFox"/>Scrape<span>Fox</span></a>
+  <ul class="nav-links"><li><a href="index.html#features">Features</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="blog.html">Blog</a></li><li><a href="https://chrome.google.com/webstore" target="_blank" class="nav-cta">Add to Chrome — Free</a></li></ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</div></nav>
+<div class="mobile-menu" id="mobileMenu"><a href="index.html#features">Features</a><a href="index.html#faq">FAQ</a><a href="blog.html">Blog</a><a href="https://chrome.google.com/webstore" target="_blank">Add to Chrome — Free</a></div>
+
+<div class="page-hero"><div class="container"><span class="section-label">Get in Touch</span><h1>Contact Us</h1><p>Have a question, bug report, or feature request? We'd love to hear from you.</p></div></div>
+
+<section><div class="container">
+  <div class="contact-grid">
+    <div>
+      <h2 style="margin-bottom:24px;">Send a Message</h2>
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="John Smith" required/></div>
+        <div class="form-group"><label>Email Address</label><input type="email" name="email" placeholder="john@example.com" required/></div>
+        <div class="form-group">
+          <label>Topic</label>
+          <select name="topic">
+            <option>General Question</option>
+            <option>Bug Report</option>
+            <option>Feature Request</option>
+            <option>Partnership</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell us how we can help..." required></textarea></div>
+        <button type="submit" class="btn-primary" style="border:none;cursor:pointer;">Send Message →</button>
+      </form>
+    </div>
+    <div class="contact-info">
+      <h2 style="margin-bottom:8px;">Other Ways to Reach Us</h2>
+      <div class="info-item"><div class="info-icon">🐛</div><div><h4>Bug Reports</h4><p>Found something broken? Open an issue on our <a href="https://github.com/scrapefox" target="_blank">GitHub repository</a>.</p></div></div>
+      <div class="info-item"><div class="info-icon">⭐</div><div><h4>Chrome Web Store</h4><p>Leave a review or report an issue on the <a href="https://chrome.google.com/webstore" target="_blank">Chrome Web Store listing</a>.</p></div></div>
+      <div class="info-item"><div class="info-icon">🐦</div><div><h4>Twitter / X</h4><p>Reach us at <a href="https://twitter.com/scrapefox" target="_blank">@ScrapeFox</a> for quick questions and updates.</p></div></div>
+      <div class="info-item"><div class="info-icon">📖</div><div><h4>Documentation</h4><p>Check our <a href="blog.html">blog and guides</a> for answers to common questions before reaching out.</p></div></div>
+      <div style="background:var(--surf);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin-top:8px;">
+        <p style="font-size:.88rem;margin:0;"><strong style="color:var(--text);">⏱ Response Time:</strong> We typically respond within 24–48 hours on business days.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo" style="text-decoration:none;"><img src="images/favicon-48.png" alt="ScrapeFox" style="width:30px;height:30px;border-radius:7px;"/>Scrape<span style="color:var(--orange)">Fox</span></a><p>Free Chrome extension to export website data to CSV.</p></div><div class="footer-col"><h4>Product</h4><ul><li><a href="index.html#features">Features</a></li><li><a href="https://chrome.google.com/webstore" target="_blank">Download</a></li></ul></div><div class="footer-col"><h4>Resources</h4><ul><li><a href="blog.html">Blog</a></li></ul></div><div class="footer-col"><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div></div><div class="footer-bottom"><p style="color:var(--muted);">© 2025 ScrapeFox. All rights reserved.</p></div></div></footer>
+<script src="js/main.js"></script>
+</body></html>

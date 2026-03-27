@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- ══════════════════════════════════════════════════════════
+       HOW TO ADD A NEW BLOG POST — READ THIS FIRST!
+       ══════════════════════════════════════════════════════════
+       STEP 1: Copy this file. Rename it to your post topic.
+               Example: how-to-scrape-linkedin.html
+       STEP 2: Update the 4 items marked CHANGE below
+       STEP 3: Write your post content in the <div class="prose"> section
+       STEP 4: Add a card for it on blog.html (follow the comment there)
+       STEP 5: Add it to sitemap.xml
+       ══════════════════════════════════════════════════════════ -->
+
+  <!-- CHANGE 1: Update the title -->
+  <title>YOUR POST TITLE HERE – ScrapeFox Blog</title>
+
+  <!-- CHANGE 2: Write a 150-160 character description -->
+  <meta name="description" content="YOUR META DESCRIPTION HERE — describe what the reader will learn in this post in 150-160 characters."/>
+
+  <!-- CHANGE 3: Update the URL to match your filename -->
+  <link rel="canonical" href="https://scrapefox.com/blog/YOUR-FILENAME.html"/>
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png"/>
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/favicon-180.png"/>
+  <meta property="og:title" content="YOUR POST TITLE HERE – ScrapeFox Blog"/>
+  <meta property="og:description" content="YOUR META DESCRIPTION HERE"/>
+  <meta property="og:type" content="article"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo"><img src="../images/favicon-48.png" alt="ScrapeFox"/>Scrape<span>Fox</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#features">Features</a></li>
+      <li><a href="../index.html#how-it-works">How It Works</a></li>
+      <li><a href="../index.html#faq">FAQ</a></li>
+      <li><a href="../blog.html" class="active">Blog</a></li>
+      <li><a href="https://chrome.google.com/webstore" target="_blank" class="nav-cta">Add to Chrome — Free</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html#features">Features</a>
+  <a href="../index.html#how-it-works">How It Works</a>
+  <a href="../index.html#faq">FAQ</a>
+  <a href="../blog.html">Blog</a>
+  <a href="https://chrome.google.com/webstore" target="_blank">Add to Chrome — Free</a>
+</div>
+
+<article>
+  <div class="blog-single">
+    <div class="blog-single-header">
+
+      <!-- CHANGE 4: Update tag, title, date, read time -->
+      <span class="blog-tag">Guide</span>
+      <h1>YOUR FULL BLOG POST TITLE GOES HERE</h1>
+      <div class="meta">
+        <span>📅 Month DD, YYYY</span>
+        <span>⏱ X min read</span>
+        <span>✍ ScrapeFox Team</span>
+      </div>
+    </div>
+
+    <div class="prose">
+
+      <!-- ══════════════════════════════════════════════════
+           WRITE YOUR BLOG POST CONTENT BELOW THIS LINE
+           Use these HTML tags:
+           <h2> for section headings
+           <h3> for sub-headings
+           <p>  for paragraphs
+           <ul><li> for bullet lists
+           <ol><li> for numbered lists
+           <strong> for bold text
+           <a href="URL"> for links
+           <blockquote><p> for highlighted quotes
+           <code> for inline code
+           <hr> for a divider line
+           ══════════════════════════════════════════════════ -->
+
+      <p>Write your introduction here. Tell readers what they will learn and why it matters.</p>
+
+      <h2>Section One Title</h2>
+      <p>Write your first section content here.</p>
+
+      <h2>Section Two Title</h2>
+      <p>Write your second section content here.</p>
+      <ul>
+        <li>Bullet point one</li>
+        <li>Bullet point two</li>
+        <li>Bullet point three</li>
+      </ul>
+
+      <blockquote>
+        <p>Add a key insight or quote here to highlight an important point.</p>
+      </blockquote>
+
+      <h2>Section Three Title</h2>
+      <p>Continue your content here...</p>
+
+      <h2>Conclusion</h2>
+      <p>Summarize the key points and add a call to action.</p>
+      <p>Ready to get started? <a href="https://chrome.google.com/webstore" target="_blank">Install ScrapeFox for free</a> and start exporting web data in seconds.</p>
+
+    </div>
+  </div>
+</article>
+
+<div class="container text-center" style="padding-bottom:60px;">
+  <a href="../blog.html" class="btn-secondary">← Back to All Posts</a>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="nav-logo" style="text-decoration:none;"><img src="../images/favicon-48.png" alt="ScrapeFox" style="width:30px;height:30px;border-radius:7px;"/>Scrape<span style="color:var(--orange)">Fox</span></a>
+        <p>Free Chrome extension to export any website's table and list data to CSV. No coding required.</p>
+      </div>
+      <div class="footer-col"><h4>Product</h4><ul><li><a href="../index.html#features">Features</a></li><li><a href="../index.html#how-it-works">How It Works</a></li><li><a href="../index.html#faq">FAQ</a></li><li><a href="https://chrome.google.com/webstore" target="_blank">Download</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="../blog.html">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../terms.html">Terms of Service</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:var(--muted);">© 2025 ScrapeFox. All rights reserved.</p>
+      <div class="footer-socials"><a href="https://github.com/scrapefox" target="_blank">GH</a><a href="https://twitter.com/scrapefox" target="_blank">TW</a></div>
+    </div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

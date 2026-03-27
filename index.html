@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScrapeFox – Export Any Website Data to CSV in One Click</title>
+  <meta name="description" content="ScrapeFox is a free Chrome extension that exports tables and list data from any website to CSV. Supports multi-page scraping up to 20 pages. Works on ColdLytics, Apollo, ZoomInfo and more."/>
+  <meta name="keywords" content="web scraper chrome extension, export table to csv, web data exporter, scrape website data, csv downloader, ScrapeFox"/>
+  <meta name="author" content="ScrapeFox"/>
+  <link rel="canonical" href="https://scrapefox.com/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ScrapeFox – Export Any Website Data to CSV"/>
+  <meta property="og:description" content="Free Chrome extension. Export tables and lists from any website to CSV in one click. Multi-page scraping up to 20 pages."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://scrapefox.com/"/>
+  <meta property="og:image" content="https://scrapefox.com/images/og-image.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="ScrapeFox – Web Data Exporter Chrome Extension"/>
+  <meta name="twitter:description" content="Export any website table to CSV in one click. Free Chrome extension."/>
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png"/>
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png"/>
+  <link rel="manifest" href="site.webmanifest"/>
+
+  <link rel="stylesheet" href="css/style.css"/>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ScrapeFox",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Export table and list data from any website to CSV. Multi-page scraping up to 20 pages.",
+    "url": "https://scrapefox.com"
+  }
+  </script>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/favicon-48.png" alt="ScrapeFox logo"/>
+      Scrape<span>Fox</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#how-it-works">How It Works</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="https://chrome.google.com/webstore" target="_blank" class="nav-cta">Add to Chrome — Free</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#features">Features</a>
+  <a href="index.html#how-it-works">How It Works</a>
+  <a href="index.html#faq">FAQ</a>
+  <a href="blog.html">Blog</a>
+  <a href="https://chrome.google.com/webstore" target="_blank">Add to Chrome — Free</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">🦊 Free Chrome Extension — No Signup Required</div>
+    <h1>Export Any Website<br><span>Data to CSV</span><br>in One Click</h1>
+    <p>ScrapeFox extracts tables, lists and directory data from any website — even React and Vue apps — and saves it as a clean CSV file automatically.</p>
+    <div class="hero-btns">
+      <a href="https://chrome.google.com/webstore" target="_blank" class="btn-primary">⬇ Add to Chrome — It's Free</a>
+      <a href="index.html#how-it-works" class="btn-secondary">See How It Works →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>20</strong><span>Pages per Export</span></div>
+      <div class="hero-stat"><strong>Any</strong><span>Website Supported</span></div>
+      <div class="hero-stat"><strong>100%</strong><span>Free &amp; Private</span></div>
+      <div class="hero-stat"><strong>1-Click</strong><span>CSV Download</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUSTED BY ── -->
+<section style="padding:40px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); background:var(--bg2);">
+  <div class="container text-center">
+    <p style="font-size:.85rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:24px;">Works on popular platforms</p>
+    <div style="display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;">
+      <span style="color:var(--muted);font-weight:600;font-size:1rem;">ColdLytics</span>
+      <span style="color:var(--border)">•</span>
+      <span style="color:var(--muted);font-weight:600;font-size:1rem;">Apollo.io</span>
+      <span style="color:var(--border)">•</span>
+      <span style="color:var(--muted);font-weight:600;font-size:1rem;">ZoomInfo</span>
+      <span style="color:var(--border)">•</span>
+      <span style="color:var(--muted);font-weight:600;font-size:1rem;">LinkedIn</span>
+      <span style="color:var(--border)">•</span>
+      <span style="color:var(--muted);font-weight:600;font-size:1rem;">Hunter.io</span>
+      <span style="color:var(--border)">•</span>
+      <span style="color:var(--muted);font-weight:600;font-size:1rem;">Any Website</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURES ── -->
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Features</span>
+      <h2>Everything You Need to<br>Export Web Data Fast</h2>
+      <p>Powerful enough for power users. Simple enough for anyone with zero coding knowledge.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">⬇</div>
+        <h3>One-Click CSV Export</h3>
+        <p>Click the ScrapeFox icon, hit Export — your CSV file downloads automatically. No configuration, no code, no fuss.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📑</div>
+        <h3>Multi-Page Scraping</h3>
+        <p>Automatically navigate through up to 20 pages and merge all data into a single, clean, organized CSV file.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🌐</div>
+        <h3>Works on Any Website</h3>
+        <p>Standard HTML tables, React/Vue/Angular apps, ARIA grids, paginated directories — ScrapeFox handles them all.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎯</div>
+        <h3>Smart Column Detection</h3>
+        <p>Automatically detects headers and column structure. Your CSV always comes out properly organized with headers at the top.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔒</div>
+        <h3>100% Private</h3>
+        <p>All processing happens locally in your browser. No data is ever sent to any server. No account required.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3>Instant &amp; Lightweight</h3>
+        <p>ScrapeFox is fast and doesn't slow your browser. Single-page exports complete in seconds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section id="how-it-works" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">How It Works</span>
+      <h2>Export Data in 3 Simple Steps</h2>
+      <p>No technical knowledge needed. If you can click a button, you can use ScrapeFox.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h3>Install the Extension</h3>
+        <p>Add ScrapeFox to Chrome from the Web Store — completely free. No signup, no credit card.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <h3>Open Any Website</h3>
+        <p>Navigate to the website with the data you want. Make sure the page has fully loaded so all rows are visible.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <h3>Click Export as CSV</h3>
+        <p>Click the ScrapeFox icon in your toolbar, choose single or multi-page, and hit Export. Your file downloads instantly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Testimonials</span>
+      <h2>Loved by Sales Teams<br>and Researchers</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"ScrapeFox saved me hours every week. I export lead lists from Apollo directly to CSV and import them into my CRM in minutes."</p>
+        <div class="testimonial-author">
+          <div class="avatar">JM</div>
+          <div><strong>James Mitchell</strong><span>Sales Manager</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I had zero coding knowledge and thought I could never scrape data. ScrapeFox made it completely effortless. Absolutely brilliant."</p>
+        <div class="testimonial-author">
+          <div class="avatar">SA</div>
+          <div><strong>Sara Alvarez</strong><span>Marketing Researcher</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The multi-page export is a game changer. I scraped 20 pages of company data from ColdLytics into one perfect CSV file."</p>
+        <div class="testimonial-author">
+          <div class="avatar">RK</div>
+          <div><strong>Ravi Kumar</strong><span>Growth Hacker</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">FAQ</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q">Is ScrapeFox completely free? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Yes, ScrapeFox is 100% free. There is no premium plan, no subscription, and no hidden charges. Just install and use.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Does it work on websites that use React or Vue? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Yes! ScrapeFox uses a smart 5-layer extraction engine that detects repeating row structures in React, Vue, and Angular apps — not just standard HTML tables.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">How many pages can I export at once? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>ScrapeFox supports up to 20 pages per export. All pages are merged into a single CSV file with headers appearing only once at the top.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Is my data safe? Does it go to a server? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>All data extraction happens entirely within your browser. No data is sent to any external server. Your exported data is 100% private and stays on your device.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Why is the extension showing "No table data found"? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>This usually means the page hasn't fully loaded yet. Scroll through all the data rows to make sure they're rendered on screen, then try exporting again.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Does it work on all browsers? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>ScrapeFox is currently available for Google Chrome. It also works on Chromium-based browsers like Brave, Edge, and Opera.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── LATEST BLOG ── -->
+<section id="blog">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Blog</span>
+      <h2>Tips, Guides &amp; Updates</h2>
+      <p>Learn how to get the most out of ScrapeFox and web data extraction.</p>
+    </div>
+    <div class="blog-grid">
+      <a href="blog/how-to-export-website-data-to-csv.html" class="blog-card reveal" style="text-decoration:none;color:inherit;">
+        <div class="blog-thumb">📊<span class="blog-tag">Guide</span></div>
+        <div class="blog-body">
+          <div class="blog-meta">March 27, 2025 &nbsp;·&nbsp; 5 min read</div>
+          <h3>How to Export Any Website Data to CSV Without Coding</h3>
+          <p>Step-by-step guide to extracting table data from any website using ScrapeFox Chrome extension.</p>
+          <span class="blog-read">Read Article →</span>
+        </div>
+      </a>
+      <a href="blog/multi-page-scraping-guide.html" class="blog-card reveal" style="text-decoration:none;color:inherit;">
+        <div class="blog-thumb">📑<span class="blog-tag">Tutorial</span></div>
+        <div class="blog-body">
+          <div class="blog-meta">March 25, 2025 &nbsp;·&nbsp; 7 min read</div>
+          <h3>Multi-Page Scraping: How to Collect 1000+ Rows in One CSV File</h3>
+          <p>Learn how to use ScrapeFox's multi-page export to collect data from paginated websites automatically.</p>
+          <span class="blog-read">Read Article →</span>
+        </div>
+      </a>
+      <a href="blog/best-websites-to-scrape-for-leads.html" class="blog-card reveal" style="text-decoration:none;color:inherit;">
+        <div class="blog-thumb">🎯<span class="blog-tag">Tips</span></div>
+        <div class="blog-body">
+          <div class="blog-meta">March 20, 2025 &nbsp;·&nbsp; 6 min read</div>
+          <h3>5 Best Websites to Scrape for B2B Lead Generation in 2025</h3>
+          <p>Discover the top platforms where ScrapeFox works best for building high-quality lead lists.</p>
+          <span class="blog-read">Read Article →</span>
+        </div>
+      </a>
+    </div>
+    <div class="text-center mt-32">
+      <a href="blog.html" class="btn-secondary">View All Blog Posts →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section style="padding:80px 0;">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <h2>Start Exporting Data Today</h2>
+      <p>Free forever. No account needed. Works on any website. Install in 30 seconds.</p>
+      <a href="https://chrome.google.com/webstore" target="_blank" class="btn-primary">⬇ Add ScrapeFox to Chrome — Free</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;">
+          <img src="images/favicon-48.png" alt="ScrapeFox" style="width:30px;height:30px;border-radius:7px;"/>
+          Scrape<span style="color:var(--orange)">Fox</span>
+        </a>
+        <p>Free Chrome extension to export any website's table and list data to CSV. No coding required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#how-it-works">How It Works</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="https://chrome.google.com/webstore" target="_blank">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="blog/how-to-export-website-data-to-csv.html">Export Guide</a></li>
+          <li><a href="blog/multi-page-scraping-guide.html">Multi-Page Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:var(--muted);">© 2025 ScrapeFox. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/scrapefox" target="_blank" title="GitHub">GH</a>
+        <a href="https://twitter.com/scrapefox" target="_blank" title="Twitter">TW</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
